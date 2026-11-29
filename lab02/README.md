@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Thanakorn Charnpatanakorn |
+| **Nickname** | Ken Ken |
+| **Student ID** | 692115019 |
 | **Section** | 701 |
 
 ## How to run
@@ -18,12 +18,15 @@ npm start        # Part D — the daily report
 
 ## My own function (Part D)
 
-_Name of your function, what it returns, and which array methods it uses._
+`itemsWithTag(menu, tag)` returns the names of all menu items that have a given tag. For example, `itemsWithTag(menu, "spicy")` returns `["Khao Soi", "Basil Chicken Rice"]`.
+
+It works in two steps. First, `filter` with `includes` keeps only the items whose `tags` array contains the tag. Then `map` takes just the name from each of those items.
+
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: when would you use map, filter, find and reduce?_
+I learned how to work with arrays of objects using `map`, `filter`, `find` and `reduce` instead of loops. I also learned how to use spread to copy an object without changing the original, and how `export` and `import` let me split my code across files.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I used Claude to explain concepts I found confusing, including `map`, `filter`, `find`, `reduce`, spread, template literals, and `import`/`export`. It helped me understand how each one works so I could write the code myself.
