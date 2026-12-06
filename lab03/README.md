@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Thanakorn Charnpatanakorn |
+| **Nickname** | Ken Ken |
+| **Student ID** | 692115019 |
 | **Section** | 701 |
 
 ## How to run
@@ -20,14 +20,12 @@ npm run broken   # the API returns 500 → you should see your error message
 
 ## Screenshot
 
-_Add a screenshot of your page with the weather line: save it as `screenshot.png` in lab03 and it shows here._
-
 ![My Kad Café page](screenshot.png)
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
+`fetch` needs `await` twice: once to wait for the server's response, and once for `res.json()` to read the body and turn it into data. While waiting, my page shows "Loading menu…", and if the request fails it shows a red error message.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I used Claude to help me understand the concepts in this lab (async/await, fetch, Promise.all and the DOM) and to help me with the code. I read through the code and can explain each part.
