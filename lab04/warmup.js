@@ -16,6 +16,7 @@ const TABLES = [
 function helloRoute(app) {
   app.get("/hello", (req, res) => {
     const message = "Sawasdee from Kad Café";
+    res.send(message);
   });
 }
 
