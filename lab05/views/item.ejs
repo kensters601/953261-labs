@@ -4,3 +4,17 @@
 <p>Category: food</p>
 <p class="price">70 THB</p>
 <p><a href="/menu">← Back to the menu</a></p>
+
+<%- include("partials/head") %>
+<%- include("partials/header") %>
+
+<h1><%= item.name %></h1>
+<p>Category: <%= item.category %></p>
+<% if (item.available) { %>
+  <p class="price"><%= item.price %> THB</p>
+<% } else { %>
+  <p class="sold-out">Sold out</p>
+<% } %>
+<p><a href="/menu">← Back to the menu</a></p>
+
+<%- include("partials/footer") %>
