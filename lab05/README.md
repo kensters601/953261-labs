@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Thanakorn Charnpatanakorn |
+| **Nickname** | Ken Ken |
+| **Student ID** | 692115019 |
 | **Section** | 701 |
 
 ## How to run
@@ -21,18 +21,19 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Address | Template | Data it gets |
 |---|---|---|
 | `/` | `home.ejs` | `title`, `shop` |
-| _add one row for each of your routes_ | | |
+| `/menu` | `menu.ejs` | `title`, `items` (all, or only `?category=`) |
+| `/menu/:id` | `item.ejs` | `title`, `item`; unknown id: 404 page |
+| `/about` | `about.ejs` | `title`, `shop` |
+| any other address | `404.ejs` | `title`; status 404 |
 
 ## Screenshot
-
-_Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and it shows here._
 
 ![My Kad Café menu page](screenshot.png)
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
+`<% %>` runs JavaScript, such as a loop or an if, and shows nothing. `<%= %>` shows a value and makes it safe by turning characters like `<` into text, so it is used for all data. `<%- %>` shows raw HTML and is only used for `include`. We use partials so the head, header and footer are written once and used on every page; a new link such as About is then added in one file instead of every page.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I used Claude to help me with the code for this lab. I read through the code and can explain each part.
